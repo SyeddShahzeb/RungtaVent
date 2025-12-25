@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CampusVent - Rungta University</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Roboto:wght@300;400;500&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Animated Background -->
+    <div class="animated-bg">
+        <div class="gradient-orb"></div>
+        <div class="gradient-orb"></div>
+        <div class="gradient-orb"></div>
+    </div>
+    
+    <!-- Particles -->
+    <div class="particles">
+        <div class="particle"></div>
+        <div class="particle"></div>
+        <div class="particle"></div>
+        <div class="particle"></div>
+        <div class="particle"></div>
+    </div>
+    
+    <!-- Header/Navigation -->
+    <header>
+        <nav class="navbar">
+            <div class="logo-container">
+                <h1 class="university-name">Rungta <span>University</span></h1>
+                <h2 class="portal-title">CampusVent</h2>
+            </div>
+            <div class="nav-links">
+                <a href="index.html" class="nav-link active"><i class="fas fa-home"></i> Home</a>
+                <a href="dashboard.html" class="nav-link"><i class="fas fa-tachometer-alt"></i> Dashboard</a>
+                <a href="feedback.html" class="nav-link"><i class="fas fa-comment-alt"></i> Feedback</a>
+                <a href="discussion.html" class="nav-link"><i class="fas fa-comments"></i> Live Discussion</a>
+                <a href="alumni.html" class="nav-link"><i class="fas fa-user-graduate"></i> Alumni Tests</a>
+                <a href="login.html" class="nav-link login-btn"><i class="fas fa-sign-in-alt"></i> Login</a>
+            </div>
+            <div class="mobile-menu-btn">
+                <i class="fas fa-bars"></i>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-content">
+            <h1 class="hero-title">Your Voice Matters at <span class="highlight">Rungta University</span></h1>
+            <p class="hero-subtitle">Share anonymous feedback, suggestions, and concerns about campus facilities and services. Make your campus better!</p>
+            <div class="hero-btns">
+                <a href="feedback.html" class="btn-primary">Post Feedback <i class="fas fa-arrow-right"></i></a>
+                <a href="dashboard.html" class="btn-secondary">View Dashboard <i class="fas fa-chart-bar"></i></a>
+            </div>
+        </div>
+        <div class="hero-image">
+            <div class="feedback-card-preview">
+                <div class="preview-header">
+                    <div class="preview-badge critical">Critical</div>
+                    <div class="preview-time">2 hours ago</div>
+                </div>
+                <div class="preview-body">
+                    <h3>Library AC is too cold!</h3>
+                    <p>The library AC on the 2nd floor is freezing. Can we adjust the temperature?</p>
+                </div>
+                <div class="preview-footer">
+                    <div class="preview-votes">
+                        <span><i class="fas fa-thumbs-up"></i> 42</span>
+                        <span><i class="fas fa-thumbs-down"></i> 3</span>
+                    </div>
+                    <div class="preview-status resolved">Resolved</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Stats Section -->
+    <section class="stats-section">
+        <div class="container">
+            <h2 class="section-title">CampusVent in Numbers</h2>
+            <p class="section-subtitle">Join thousands of students who have made Rungta University better</p>
+            <div class="stats-grid">
+                <div class="stat-card">
+                    <div class="stat-icon"><i class="fas fa-comment-dots"></i></div>
+                    <div class="stat-number" id="feedbackCount">1,247</div>
+                    <div class="stat-label">Feedback Posts</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-icon"><i class="fas fa-check-circle"></i></div>
+                    <div class="stat-number" id="resolvedCount">892</div>
+                    <div class="stat-label">Issues Resolved</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-icon"><i class="fas fa-users"></i></div>
+                    <div class="stat-number" id="activeUsers">3,458</div>
+                    <div class="stat-label">Active Users</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-icon"><i class="fas fa-star"></i></div>
+                    <div class="stat-number" id="satisfactionRate">94%</div>
+                    <div class="stat-label">Satisfaction Rate</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="features-section">
+        <div class="container">
+            <h2 class="section-title">Why Use CampusVent?</h2>
+            <p class="section-subtitle">A comprehensive platform to improve campus life at Rungta University</p>
+            
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon"><i class="fas fa-user-secret"></i></div>
+                    <h3>100% Anonymous</h3>
+                    <p>Share your thoughts without revealing your identity. Your privacy is our priority.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon"><i class="fas fa-bullhorn"></i></div>
+                    <h3>Make an Impact</h3>
+                    <p>Your feedback leads to real changes. See issues marked as "Resolved" in real-time.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon"><i class="fas fa-chart-line"></i></div>
+                    <h3>Track Progress</h3>
+                    <p>Upvote/downvote system highlights the most pressing campus issues.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon"><i class="fas fa-comments"></i></div>
+                    <h3>Live Discussions</h3>
+                    <p>Participate in real-time discussions about campus facilities and services.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon"><i class="fas fa-star"></i></div>
+                    <h3>Rate & Review</h3>
+                    <p>Rate campus services and write reviews to help others make informed decisions.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon"><i class="fas fa-graduation-cap"></i></div>
+                    <h3>Alumni Tests</h3>
+                    <p>Access practice tests and resources shared by successful alumni.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Recent Feedback Preview -->
+    <section class="feedback-preview-section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Recent Campus Feedback</h2>
+                <a href="feedback.html" class="view-all-link">View All <i class="fas fa-arrow-right"></i></a>
+            </div>
+            
+            <div class="feedback-grid" id="recentFeedback">
+                <!-- Feedback items will be loaded here via JavaScript -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <h2 class="university-name">Rungta <span>University</span></h2>
+                    <h3>CampusVent Portal</h3>
+                    <p>Anonymous Feedback System</p>
+                </div>
+                
+                <div class="footer-links">
+                    <h4>Quick Links</h4>
+                    <a href="index.html">Home</a>
+                    <a href="dashboard.html">Dashboard</a>
+                    <a href="feedback.html">Submit Feedback</a>
+                    <a href="discussion.html">Live Discussions</a>
+                </div>
+                
+                <div class="footer-links">
+                    <h4>Resources</h4>
+                    <a href="alumni.html">Alumni Tests</a>
+                    <a href="social.html">Social Media</a>
+                    <a href="guidelines.html">Guidelines</a>
+                    <a href="faq.html">FAQ</a>
+                </div>
+                
+                <div class="footer-social">
+                    <h4>Connect With Us</h4>
+                    <div class="social-icons">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-linkedin"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                    </div>
+                    <p class="contact-email">campusvent@rungtauniversity.edu</p>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2023 Rungta University - CampusVent. All rights reserved.</p>
+                <p>Designed with <i class="fas fa-heart"></i> for the Rungta University community</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Floating Action Button -->
+    <div class="fab-button" id="fabButton">
+        <i class="fas fa-plus"></i>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

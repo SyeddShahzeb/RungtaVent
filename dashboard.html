@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard - CampusVent</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="dashboard.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Roboto:wght@300;400;500&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Animated Background -->
+    <div class="animated-bg">
+        <div class="gradient-orb"></div>
+        <div class="gradient-orb"></div>
+        <div class="gradient-orb"></div>
+    </div>
+    
+    <!-- Particles -->
+    <div class="particles">
+        <div class="particle"></div>
+        <div class="particle"></div>
+        <div class="particle"></div>
+        <div class="particle"></div>
+        <div class="particle"></div>
+    </div>
+    
+    <!-- Header/Navigation -->
+    <header>
+        <nav class="navbar">
+            <div class="logo-container">
+                <h1 class="university-name">Rungta <span>University</span></h1>
+                <h2 class="portal-title">CampusVent Dashboard</h2>
+            </div>
+            <div class="nav-links">
+                <a href="index.html" class="nav-link"><i class="fas fa-home"></i> Home</a>
+                <a href="dashboard.html" class="nav-link active"><i class="fas fa-tachometer-alt"></i> Dashboard</a>
+                <a href="feedback.html" class="nav-link"><i class="fas fa-comment-alt"></i> Feedback</a>
+                <a href="discussion.html" class="nav-link"><i class="fas fa-comments"></i> Live Discussion</a>
+                <a href="alumni.html" class="nav-link"><i class="fas fa-user-graduate"></i> Alumni Tests</a>
+                <div class="user-menu">
+                    <img src="https://ui-avatars.com/api/?name= Md+Shahzeb &background=8B0000&color=fff" alt="User" class="user-avatar">
+                    <span class="user-name"> Md Shahzeb</span>
+                    <div class="user-dropdown">
+                        <a href="profile.html"><i class="fas fa-user"></i> Profile</a>
+                        <a href="my-feedback.html"><i class="fas fa-comments"></i> My Feedback</a>
+                        <a href="settings.html"><i class="fas fa-cog"></i> Settings</a>
+                        <a href="index.html"><i class="fas fa-sign-out-alt"></i> Logout</a>
+                    </div>
+                </div>
+            </div>
+            <div class="mobile-menu-btn">
+                <i class="fas fa-bars"></i>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Dashboard Main Content -->
+    <main class="dashboard-container">
+        <div class="dashboard-header">
+            <h1>Welcome to Your Dashboard</h1>
+            <p>Manage your Dashboard, track issues, and interact with the campus community</p>
+        </div>
+        
+        <div class="dashboard-content">
+            <!-- Left Sidebar -->
+            <aside class="dashboard-sidebar">
+                <div class="sidebar-card user-info-card">
+                    <div class="user-avatar-large">
+                        <img src="https://ui-avatars.com/api/?name=Md+Shahzeb &background=8B0000&color=fff&size=120" alt="User">
+                    </div>
+                    <h3>MdShahzeb</h3>
+                    <p class="user-role">Student • CSE Cyber Security</p>
+                    <div class="user-stats">
+                        <div class="user-stat">
+                            <span class="stat-number"> 24</span>
+                            <span class="stat-label">Feedback Posted</span>
+                        </div>
+                        <div class="user-stat">
+                            <span class="stat-number">18</span>
+                            <span class="stat-label">Issues Resolved</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="sidebar-card quick-actions">
+                    <h3>Quick Actions</h3>
+                    <a href="feedback.html" class="action-btn"><i class="fas fa-plus-circle"></i> New Feedback</a>
+                    <a href="my-feedback.html" class="action-btn"><i class="fas fa-history"></i> My Feedback History</a>
+                    <a href="discussion.html" class="action-btn"><i class="fas fa-comments"></i> Join Discussion</a>
+                    <a href="alumni.html" class="action-btn"><i class="fas fa-graduation-cap"></i> Alumni Tests</a>
+                </div>
+                
+                <div class="sidebar-card categories-card">
+                    <h3>Categories</h3>
+                    <div class="category-list">
+                        <a href="#" class="category-item active">All Issues</a>
+                        <a href="#" class="category-item">Facilities</a>
+                        <a href="#" class="category-item">Academic</a>
+                        <a href="#" class="category-item">Food & Dining</a>
+                        <a href="#" class="category-item">Hostel</a>
+                        <a href="#" class="category-item">Sports</a>
+                        <a href="#" class="category-item">Library</a>
+                        <a href="#" class="category-item">Transport</a>
+                    </div>
+                </div>
+            </aside>
+            
+            <!-- Main Dashboard Area -->
+            <section class="dashboard-main">
+                <!-- Stats Overview -->
+                <div class="dashboard-stats">
+                    <div class="stat-card">
+                        <div class="stat-icon"><i class="fas fa-comments"></i></div>
+                        <div class="stat-content">
+                            <h3>Total Feedback</h3>
+                            <p class="stat-number">1,247</p>
+                            <p class="stat-change"><i class="fas fa-arrow-up"></i> 12% this month</p>
+                        </div>
+                    </div>
+                    
+                    <div class="stat-card">
+                        <div class="stat-icon"><i class="fas fa-check-circle"></i></div>
+                        <div class="stat-content">
+                            <h3>Resolved Issues</h3>
+                            <p class="stat-number">892</p>
+                            <p class="stat-change"><i class="fas fa-arrow-up"></i> 8% this month</p>
+                        </div>
+                    </div>
+                    
+                    <div class="stat-card">
+                        <div class="stat-icon"><i class="fas fa-clock"></i></div>
+                        <div class="stat-content">
+                            <h3>In Progress</h3>
+                            <p class="stat-number">215</p>
+                            <p class="stat-change"><i class="fas fa-arrow-up"></i> 5% this month</p>
+                        </div>
+                    </div>
+                    
+                    <div class="stat-card">
+                        <div class="stat-icon"><i class="fas fa-fire"></i></div>
+                        <div class="stat-content">
+                            <h3>Trending Issues</h3>
+                            <p class="stat-number">18</p>
+                            <p class="stat-change"><i class="fas fa-arrow-up"></i> 3 new today</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Recent Activity -->
+                <div class="dashboard-section">
+                    <div class="section-header">
+                        <h2>Recent Activity</h2>
+                        <a href="activity.html" class="view-all-link">View All <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                    
+                    <div class="activity-feed">
+                        <div class="activity-item">
+                            <div class="activity-icon resolved">
+                                <i class="fas fa-check-circle"></i>
+                            </div>
+                            <div class="activity-content">
+                                <h4>Your feedback about library AC has been resolved</h4>
+                                <p class="activity-time">2 hours ago</p>
+                            </div>
+                        </div>
+                        
+                        <div class="activity-item">
+                            <div class="activity-icon new">
+                                <i class="fas fa-comment-medical"></i>
+                            </div>
+                            <div class="activity-content">
+                                <h4>New feedback posted in Food & Dining category</h4>
+                                <p class="activity-time">5 hours ago</p>
+                            </div>
+                        </div>
+                        
+                        <div class="activity-item">
+                            <div class="activity-icon trending">
+                                <i class="fas fa-fire"></i>
+                            </div>
+                            <div class="activity-content">
+                                <h4>Your feedback about WiFi is now trending</h4>
+                                <p class="activity-time">1 day ago</p>
+                            </div>
+                        </div>
+                        
+                        <div class="activity-item">
+                            <div class="activity-icon vote">
+                                <i class="fas fa-thumbs-up"></i>
+                            </div>
+                            <div class="activity-content">
+                                <h4>15 people upvoted your suggestion about extended library hours</h4>
+                                <p class="activity-time">2 days ago</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Top Issues -->
+                <div class="dashboard-section">
+                    <div class="section-header">
+                        <h2>Top Trending Issues</h2>
+                        <a href="feedback.html" class="view-all-link">View All <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                    
+                    <div class="issues-list">
+                        <div class="issue-card critical">
+                            <div class="issue-header">
+                                <span class="issue-badge critical">Critical</span>
+                                <span class="issue-votes"><i class="fas fa-thumbs-up"></i> 124</span>
+                            </div>
+                            <h3>WiFi in dormitories needs improvement</h3>
+                            <p>The WiFi connection in the north dormitory is very unstable, especially in the evenings.</p>
+                            <div class="issue-footer">
+                                <span class="issue-category">Technology</span>
+                                <span class="issue-status under-review">Under Review</span>
+                            </div>
+                        </div>
+                        
+                        <div class="issue-card suggestion">
+                            <div class="issue-header">
+                                <span class="issue-badge suggestion">Suggestion</span>
+                                <span class="issue-votes"><i class="fas fa-thumbs-up"></i> 203</span>
+                            </div>
+                            <h3>Extend library hours during exams</h3>
+                            <p>During exam season, it would be helpful if the library could stay open until midnight.</p>
+                            <div class="issue-footer">
+                                <span class="issue-category">Academic</span>
+                                <span class="issue-status resolved">Resolved</span>
+                            </div>
+                        </div>
+                        
+                        <div class="issue-card urgent">
+                            <div class="issue-header">
+                                <span class="issue-badge urgent">Urgent</span>
+                                <span class="issue-votes"><i class="fas fa-thumbs-up"></i> 89</span>
+                            </div>
+                            <h3>More vegan options in cafeteria</h3>
+                            <p>As a vegan student, I find the options very limited. Could we have at least 2 vegan options per meal?</p>
+                            <div class="issue-footer">
+                                <span class="issue-category">Food & Dining</span>
+                                <span class="issue-status under-review">Under Review</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <h2 class="university-name">Rungta <span>University</span></h2>
+                    <h3>CampusVent Dashboard</h3>
+                    <p>Manage your campus feedback</p>
+                </div>
+                
+                <div class="footer-links">
+                    <h4>Dashboard Links</h4>
+                    <a href="my-feedback.html">My Feedback</a>
+                    <a href="profile.html">Profile</a>
+                    <a href="settings.html">Settings</a>
+                    <a href="notifications.html">Notifications</a>
+                </div>
+                
+                <div class="footer-links">
+                    <h4>Resources</h4>
+                    <a href="help.html">Help Center</a>
+                    <a href="guidelines.html">Guidelines</a>
+                    <a href="privacy.html">Privacy Policy</a>
+                    <a href="terms.html">Terms of Service</a>
+                </div>
+                
+                <div class="footer-social">
+                    <h4>Connect</h4>
+                    <div class="social-icons">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-linkedin"></i></a>
+                    </div>
+                    <p class="contact-email">campusvent@rungtauniversity.edu</p>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2023 Rungta University - CampusVent Dashboard</p>
+                <p>Logged in as <strong> Md Shahzeb</strong></p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Floating Action Button -->
+    <div class="fab-button" id="fabButton">
+        <i class="fas fa-plus"></i>
+    </div>
+
+    <script src="script.js"></script>
+    <script src="dashboard.js"></script>
+</body>
+</html>

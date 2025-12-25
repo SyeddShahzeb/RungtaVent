@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Submit Feedback - CampusVent</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="feedback.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Roboto:wght@300;400;500&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Animated Background -->
+    <div class="animated-bg">
+        <div class="gradient-orb"></div>
+        <div class="gradient-orb"></div>
+        <div class="gradient-orb"></div>
+    </div>
+    
+    <!-- Particles -->
+    <div class="particles">
+        <div class="particle"></div>
+        <div class="particle"></div>
+        <div class="particle"></div>
+        <div class="particle"></div>
+        <div class="particle"></div>
+    </div>
+    
+    <!-- Header/Navigation -->
+    <header>
+        <nav class="navbar">
+            <div class="logo-container">
+                <h1 class="university-name">Rungta <span>University</span></h1>
+                <h2 class="portal-title">Submit Feedback</h2>
+            </div>
+            <div class="nav-links">
+                <a href="index.html" class="nav-link"><i class="fas fa-home"></i> Home</a>
+                <a href="dashboard.html" class="nav-link"><i class="fas fa-tachometer-alt"></i> Dashboard</a>
+                <a href="feedback.html" class="nav-link active"><i class="fas fa-comment-alt"></i> Feedback</a>
+                <a href="discussion.html" class="nav-link"><i class="fas fa-comments"></i> Live Discussion</a>
+                <a href="alumni.html" class="nav-link"><i class="fas fa-user-graduate"></i> Alumni Tests</a>
+                <a href="login.html" class="nav-link login-btn"><i class="fas fa-sign-in-alt"></i> Login</a>
+            </div>
+            <div class="mobile-menu-btn">
+                <i class="fas fa-bars"></i>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Feedback Main Content -->
+    <main class="feedback-container">
+        <div class="container">
+            <div class="feedback-header">
+                <h1>Submit Anonymous Feedback</h1>
+                <p>Share your suggestions, complaints, or ideas about campus facilities and services</p>
+            </div>
+            
+            <div class="feedback-content">
+                <!-- Feedback Form -->
+                <div class="feedback-form-container">
+                    <div class="form-header">
+                        <h2><i class="fas fa-edit"></i> New Feedback Form</h2>
+                        <p>Your identity will remain completely anonymous</p>
+                    </div>
+                    
+                    <form id="feedbackForm" class="feedback-form">
+                        <div class="form-group">
+                            <label for="feedbackTitle"><i class="fas fa-heading"></i> Title</label>
+                            <input type="text" id="feedbackTitle" placeholder="Brief title of your feedback" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="feedbackCategory"><i class="fas fa-tag"></i> Category</label>
+                            <select id="feedbackCategory" required>
+                                <option value="">Select a category</option>
+                                <option value="facilities">Campus Facilities</option>
+                                <option value="academic">Academic</option>
+                                <option value="food">Food & Dining</option>
+                                <option value="hostel">Hostel</option>
+                                <option value="library">Library</option>
+                                <option value="sports">Sports</option>
+                                <option value="transport">Transport</option>
+                                <option value="technology">Technology</option>
+                                <option value="other">Other</option>
+                            </select>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label><i class="fas fa-exclamation-circle"></i> Urgency Level</label>
+                            <div class="urgency-options">
+                                <label class="urgency-option">
+                                    <input type="radio" name="urgency" value="suggestion">
+                                    <span class="urgency-badge suggestion">Suggestion</span>
+                                    <span class="urgency-desc">General improvement idea</span>
+                                </label>
+                                <label class="urgency-option">
+                                    <input type="radio" name="urgency" value="urgent">
+                                    <span class="urgency-badge urgent">Urgent</span>
+                                    <span class="urgency-desc">Important issue needing attention</span>
+                                </label>
+                                <label class="urgency-option">
+                                    <input type="radio" name="urgency" value="critical">
+                                    <span class="urgency-badge critical">Critical</span>
+                                    <span class="urgency-desc">Serious issue needing immediate action</span>
+                                </label>
+                            </div>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="feedbackDescription"><i class="fas fa-align-left"></i> Detailed Description</label>
+                            <textarea id="feedbackDescription" rows="6" placeholder="Describe your feedback in detail. Be specific about the issue, location, and suggested solutions." required></textarea>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label><i class="fas fa-map-marker-alt"></i> Location (Optional)</label>
+                            <input type="text" id="feedbackLocation" placeholder="e.g., Main Library 2nd Floor, Cafeteria Block A">
+                        </div>
+                        
+                        <div class="form-actions">
+                            <button type="submit" class="btn-primary">
+                                <i class="fas fa-paper-plane"></i> Submit Feedback Anonymously
+                            </button>
+                            <button type="button" id="previewBtn" class="btn-secondary">
+                                <i class="fas fa-eye"></i> Preview
+                            </button>
+                        </div>
+                    </form>
+                </div>
+                
+                <!-- Guidelines Sidebar -->
+                <aside class="guidelines-sidebar">
+                    <div class="guidelines-card">
+                        <h3><i class="fas fa-info-circle"></i> Feedback Guidelines</h3>
+                        <ul class="guidelines-list">
+                            <li><i class="fas fa-check-circle"></i> Be specific and constructive</li>
+                            <li><i class="fas fa-check-circle"></i> Focus on issues, not individuals</li>
+                            <li><i class="fas fa-check-circle"></i> Provide actionable suggestions</li>
+                            <li><i class="fas fa-check-circle"></i> Include location details when relevant</li>
+                            <li><i class="fas fa-check-circle"></i> Use appropriate urgency level</li>
+                            <li><i class="fas fa-check-circle"></i> Check if similar feedback already exists</li>
+                        </ul>
+                    </div>
+                    
+                    <div class="guidelines-card">
+                        <h3><i class="fas fa-shield-alt"></i> Privacy Assurance</h3>
+                        <p>Your feedback is completely anonymous. No personal information is collected or stored with your submission.</p>
+                        <div class="privacy-features">
+                            <span class="privacy-badge"><i class="fas fa-user-secret"></i> No Tracking</span>
+                            <span class="privacy-badge"><i class="fas fa-lock"></i> Encrypted</span>
+                            <span class="privacy-badge"><i class="fas fa-eye-slash"></i> Anonymous</span>
+                        </div>
+                    </div>
+                    
+                    <div class="guidelines-card">
+                        <h3><i class="fas fa-chart-line"></i> How It Works</h3>
+                        <div class="process-steps">
+                            <div class="process-step">
+                                <span class="step-number">1</span>
+                                <p>Submit your anonymous feedback</p>
+                            </div>
+                            <div class="process-step">
+                                <span class="step-number">2</span>
+                                <p>Community upvotes important issues</p>
+                            </div>
+                            <div class="process-step">
+                                <span class="step-number">3</span>
+                                <p>Student Council reviews and addresses</p>
+                            </div>
+                            <div class="process-step">
+                                <span class="step-number">4</span>
+                                <p>Track resolution status on dashboard</p>
+                            </div>
+                        </div>
+                    </div>
+                </aside>
+            </div>
+            
+            <!-- Recent Feedback Preview -->
+            <div class="recent-feedback-section">
+                <div class="section-header">
+                    <h2>Recently Submitted Feedback</h2>
+                    <p>See what others are talking about</p>
+                </div>
+                
+                <div class="recent-feedback-grid" id="recentFeedbackGrid">
+                    <!-- Recent feedback will be loaded here -->
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Feedback Preview Modal -->
+    <div class="modal" id="previewModal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h2>Feedback Preview</h2>
+                <button class="modal-close" id="closePreview">&times;</button>
+            </div>
+            <div class="modal-body">
+                <div class="preview-card">
+                    <div class="preview-header">
+                        <div class="preview-badge suggestion" id="previewBadge">Suggestion</div>
+                        <div class="preview-time">Just now</div>
+                    </div>
+                    <h3 id="previewTitle">Feedback Title</h3>
+                    <p id="previewDescription">Feedback description will appear here.</p>
+                    <div class="preview-meta">
+                        <span><i class="fas fa-tag"></i> <span id="previewCategory">Category</span></span>
+                        <span><i class="fas fa-map-marker-alt"></i> <span id="previewLocation">Location</span></span>
+                    </div>
+                </div>
+                <p class="preview-note">This is how your feedback will appear to others. Your identity will remain anonymous.</p>
+            </div>
+            <div class="modal-footer">
+                <button class="btn-secondary" id="editPreview">Edit</button>
+                <button class="btn-primary" id="submitPreview">Submit Now</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <h2 class="university-name">Rungta <span>University</span></h2>
+                    <h3>CampusVent Feedback</h3>
+                    <p>Anonymous Submission Portal</p>
+                </div>
+                
+                <div class="footer-links">
+                    <h4>Feedback Categories</h4>
+                    <a href="#">Facilities</a>
+                    <a href="#">Academic</a>
+                    <a href="#">Food & Dining</a>
+                    <a href="#">Hostel Issues</a>
+                </div>
+                
+                <div class="footer-links">
+                    <h4>Resources</h4>
+                    <a href="guidelines.html">Submission Guidelines</a>
+                    <a href="faq.html">FAQ</a>
+                    <a href="privacy.html">Privacy Policy</a>
+                    <a href="contact.html">Contact Moderators</a>
+                </div>
+                
+                <

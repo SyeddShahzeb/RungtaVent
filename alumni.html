@@ -1,0 +1,401 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Alumni Tests - CampusVent</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="alumni.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Roboto:wght@300;400;500&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Animated Background -->
+    <div class="animated-bg">
+        <div class="gradient-orb"></div>
+        <div class="gradient-orb"></div>
+        <div class="gradient-orb"></div>
+    </div>
+    
+    <!-- Particles -->
+    <div class="particles">
+        <div class="particle"></div>
+        <div class="particle"></div>
+        <div class="particle"></div>
+        <div class="particle"></div>
+        <div class="particle"></div>
+    </div>
+    
+    <!-- Header/Navigation -->
+    <header>
+        <nav class="navbar">
+            <div class="logo-container">
+                <h1 class="university-name">Rungta <span>University</span></h1>
+                <h2 class="portal-title">Alumni Tests & Resources</h2>
+            </div>
+            <div class="nav-links">
+                <a href="index.html" class="nav-link"><i class="fas fa-home"></i> Home</a>
+                <a href="dashboard.html" class="nav-link"><i class="fas fa-tachometer-alt"></i> Dashboard</a>
+                <a href="feedback.html" class="nav-link"><i class="fas fa-comment-alt"></i> Feedback</a>
+                <a href="discussion.html" class="nav-link"><i class="fas fa-comments"></i> Live Discussion</a>
+                <a href="alumni.html" class="nav-link active"><i class="fas fa-user-graduate"></i> Alumni Tests</a>
+                <div class="user-menu">
+                    <img src="https://ui-avatars.com/api/?name=Md+Shahzeb&background=10b981&color=fff" alt="User" class="user-avatar">
+                    <span class="user-name"> Md Shahzeb</span>
+                    <div class="user-dropdown">
+                        <a href="profile.html"><i class="fas fa-user"></i> Profile</a>
+                        <a href="my-tests.html"><i class="fas fa-file-alt"></i> My Tests</a>
+                        <a href="progress.html"><i class="fas fa-chart-line"></i> Progress</a>
+                        <a href="index.html"><i class="fas fa-sign-out-alt"></i> Logout</a>
+                    </div>
+                </div>
+            </div>
+            <div class="mobile-menu-btn">
+                <i class="fas fa-bars"></i>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Alumni Tests Main Content -->
+    <main class="alumni-container">
+        <div class="container">
+            <div class="alumni-header">
+                <h1><i class="fas fa-graduation-cap"></i> Alumni Tests & Resources</h1>
+                <p>Access practice tests, study materials, and career resources shared by successful Rungta University alumni</p>
+            </div>
+            
+            <!-- Hero Banner -->
+            <div class="alumni-hero">
+                <div class="hero-content">
+                    <h2>Ace Your Exams with Alumni Support</h2>
+                    <p>Get access to curated test papers, study guides, and interview prep materials from alumni who have excelled in their fields.</p>
+                    <div class="hero-stats">
+                        <div class="hero-stat">
+                            <span class="stat-number">500+</span>
+                            <span class="stat-label">Practice Tests</span>
+                        </div>
+                        <div class="hero-stat">
+                            <span class="stat-number">200+</span>
+                            <span class="stat-label">Contributing Alumni</span>
+                        </div>
+                        <div class="hero-stat">
+                            <span class="stat-number">95%</span>
+                            <span class="stat-label">Success Rate</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="hero-image">
+                    <div class="test-preview">
+                        <div class="preview-header">
+                            <span class="preview-label">Sample Test</span>
+                            <span class="preview-difficulty medium">Medium</span>
+                        </div>
+                        <h3>Data Structures & Algorithms</h3>
+                        <p>Contributed by: <strong>SAGAR MAHTO</strong> (Google, SDE II)</p>
+                        <div class="preview-meta">
+                            <span><i class="fas fa-clock"></i> 90 min</span>
+                            <span><i class="fas fa-question-circle"></i> 50 Questions</span>
+                        </div>
+                        <button class="btn-primary">Start Test</button>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Test Categories -->
+            <div class="categories-section">
+                <div class="section-header">
+                    <h2>Browse by Category</h2>
+                    <a href="all-categories.html" class="view-all-link">All Categories <i class="fas fa-arrow-right"></i></a>
+                </div>
+                
+                <div class="categories-grid">
+                    <div class="category-card">
+                        <div class="category-icon">
+                            <i class="fas fa-laptop-code"></i>
+                        </div>
+                        <h3>Computer Science</h3>
+                        <p>DSA, OOP, Databases, Networks, Web Development</p>
+                        <span class="test-count">120 Tests</span>
+                    </div>
+                    
+                    <div class="category-card">
+                        <div class="category-icon">
+                            <i class="fas fa-calculator"></i>
+                        </div>
+                        <h3>Engineering</h3>
+                        <p>Mechanical, Civil, Electrical, Electronics</p>
+                        <span class="test-count">85 Tests</span>
+                    </div>
+                    
+                    <div class="category-card">
+                        <div class="category-icon">
+                            <i class="fas fa-chart-bar"></i>
+                        </div>
+                        <h3>Business & Management</h3>
+                        <p>Marketing, Finance, HR, Operations</p>
+                        <span class="test-count">65 Tests</span>
+                    </div>
+                    
+                    <div class="category-card">
+                        <div class="category-icon">
+                            <i class="fas fa-flask"></i>
+                        </div>
+                        <h3>Science & Research</h3>
+                        <p>Physics, Chemistry, Biology, Mathematics</p>
+                        <span class="test-count">70 Tests</span>
+                    </div>
+                    
+                    <div class="category-card">
+                        <div class="category-icon">
+                            <i class="fas fa-balance-scale"></i>
+                        </div>
+                        <h3>Law & Humanities</h3>
+                        <p>Constitutional Law, History, Sociology, Psychology</p>
+                        <span class="test-count">45 Tests</span>
+                    </div>
+                    
+                    <div class="category-card">
+                        <div class="category-icon">
+                            <i class="fas fa-briefcase"></i>
+                        </div>
+                        <h3>Placement Preparation</h3>
+                        <p>Aptitude, GD, Interview Questions, Resume Tips</p>
+                        <span class="test-count">95 Tests</span>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Featured Tests -->
+            <div class="featured-tests">
+                <div class="section-header">
+                    <h2>Featured Practice Tests</h2>
+                    <div class="filter-options">
+                        <select id="testFilter">
+                            <option value="all">All Tests</option>
+                            <option value="recent">Recently Added</option>
+                            <option value="popular">Most Popular</option>
+                            <option value="difficulty">By Difficulty</option>
+                        </select>
+                    </div>
+                </div>
+                
+                <div class="tests-grid" id="testsGrid">
+                    <!-- Tests will be loaded here -->
+                </div>
+            </div>
+            
+            <!-- Alumni Contributors -->
+            <div class="contributors-section">
+                <div class="section-header">
+                    <h2>Our Top Alumni Contributors</h2>
+                    <a href="all-alumni.html" class="view-all-link">View All <i class="fas fa-arrow-right"></i></a>
+                </div>
+                
+                <div class="contributors-grid">
+                    <div class="contributor-card">
+                        <div class="contributor-avatar">
+                            <img src="https://ui-avatars.com/api/?name=Ayan+Kumar&background=8B0000&color=fff&size=80" alt="Alumni">
+                        </div>
+                        <h3>Dr. AYAN KR SINGH</h3>
+                        <p class="contributor-role">Research Scientist at MIT</p>
+                        <p class="contributor-bio">PhD in Computer Science from Stanford. Contributed 15 advanced ML tests.</p>
+                        <div class="contributor-stats">
+                            <span><i class="fas fa-star"></i> 4.9/5</span>
+                            <span><i class="fas fa-file-alt"></i> 15 Tests</span>
+                        </div>
+                    </div>
+                    
+                    <div class="contributor-card">
+                        <div class="contributor-avatar">
+                            <img src="https://ui-avatars.com/api/?name=Rajdev+Singh&background=1e3a8a&color=fff&size=80" alt="Alumni">
+                        </div>
+                        <h3>RAJDEV SINGH</h3>
+                        <p class="contributor-role">Product Manager at Microsoft</p>
+                        <p class="contributor-bio">MBA from IIM Ahmedabad. Contributed case studies and PM interviews.</p>
+                        <div class="contributor-stats">
+                            <span><i class="fas fa-star"></i> 4.8/5</span>
+                            <span><i class="fas fa-file-alt"></i> 12 Tests</span>
+                        </div>
+                    </div>
+                    
+                    <div class="contributor-card">
+                        <div class="contributor-avatar">
+                            <img src="https://ui-avatars.com/api/?name=Divyansh+Jha&background=10b981&color=fff&size=80" alt="Alumni">
+                        </div>
+                        <h3>Divyansh JHA</h3>
+                        <p class="contributor-role">Civil Engineer at L&T</p>
+                        <p class="contributor-bio">Gold medalist in Civil Engineering. Contributed structural engineering tests.</p>
+                        <div class="contributor-stats">
+                            <span><i class="fas fa-star"></i> 4.7/5</span>
+                            <span><i class="fas fa-file-alt"></i> 8 Tests</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Testimonials -->
+            <div class="testimonials-section">
+                <h2>What Students Say</h2>
+                <div class="testimonials-slider">
+                    <div class="testimonial-card">
+                        <div class="testimonial-content">
+                            <p>"The alumni tests helped me crack my Google interview. The DSA questions were exactly what I needed!"</p>
+                        </div>
+                        <div class="testimonial-author">
+                            <img src="https://ui-avatars.com/api/?name=Manish+m2&background=8B0000&color=fff&size=40" alt="Student">
+                            <div>
+                                <h4>Manish M2</h4>
+                                <p>Placed at Google</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="testimonial-card">
+                        <div class="testimonial-content">
+                            <p>"As a humanities student, the practice tests for competitive exams were a game-changer for me."</p>
+                        </div>
+                        <div class="testimonial-author">
+                            <img src="https://ui-avatars.com/api/?name=laddu+gopal&background=1e3a8a&color=fff&size=40" alt="Student">
+                            <div>
+                                <h4>Laddu Gopal</h4>
+                                <p>Cleared UPSC Prelims</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="testimonial-card">
+                        <div class="testimonial-content">
+                            <p>"The mock placement tests prepared me perfectly for campus recruitment. Got 3 offers!"</p>
+                        </div>
+                        <div class="testimonial-author">
+                            <img src="https://ui-avatars.com/api/?name=Priyanshu+RAj&background=10b981&color=fff&size=40" alt="Student">
+                            <div>
+                                <h4>Priyanshu RAj</h4>
+                                <p>Placed at Amazon</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Test Preview Modal -->
+    <div class="modal" id="testModal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h2 id="testModalTitle">Test Details</h2>
+                <button class="modal-close" id="closeTestModal">&times;</button>
+            </div>
+            <div class="modal-body">
+                <div class="test-details">
+                    <div class="test-info">
+                        <h3 id="testName">Test Name</h3>
+                        <p id="testDescription">Test description will appear here.</p>
+                        
+                        <div class="test-meta-grid">
+                            <div class="meta-item">
+                                <i class="fas fa-clock"></i>
+                                <div>
+                                    <span class="meta-label">Duration</span>
+                                    <span class="meta-value" id="testDuration">90 min</span>
+                                </div>
+                            </div>
+                            <div class="meta-item">
+                                <i class="fas fa-question-circle"></i>
+                                <div>
+                                    <span class="meta-label">Questions</span>
+                                    <span class="meta-value" id="testQuestions">50</span>
+                                </div>
+                            </div>
+                            <div class="meta-item">
+                                <i class="fas fa-signal"></i>
+                                <div>
+                                    <span class="meta-label">Difficulty</span>
+                                    <span class="meta-value" id="testDifficulty">Medium</span>
+                                </div>
+                            </div>
+                            <div class="meta-item">
+                                <i class="fas fa-user-graduate"></i>
+                                <div>
+                                    <span class="meta-label">Contributor</span>
+                                    <span class="meta-value" id="testContributor">Alumni Name</span>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="test-topics">
+                            <h4>Topics Covered</h4>
+                            <div class="topics-list" id="testTopics">
+                                <!-- Topics will be added here -->
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="test-instructions">
+                        <h4><i class="fas fa-info-circle"></i> Instructions</h4>
+                        <ul>
+                            <li>Test must be completed in one session</li>
+                            <li>Timer will start when you begin the test</li>
+                            <li>You can review answers before submission</li>
+                            <li>Detailed solutions provided after completion</li>
+                            <li>Your score will be saved to your profile</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            <div class="modal-footer">
+                <button class="btn-secondary" id="saveTest">Save for Later</button>
+                <button class="btn-primary" id="startTest">Start Test Now</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <h2 class="university-name">Rungta <span>University</span></h2>
+                    <h3>Alumni Test Portal</h3>
+                    <p>Success through shared knowledge</p>
+                </div>
+                
+                <div class="footer-links">
+                    <h4>Test Categories</h4>
+                    <a href="#" data-category="cs">Computer Science</a>
+                    <a href="#" data-category="engineering">Engineering</a>
+                    <a href="#" data-category="business">Business</a>
+                    <a href="#" data-category="placement">Placement Prep</a>
+                </div>
+                
+                <div class="footer-links">
+                    <h4>Resources</h4>
+                    <a href="study-materials.html">Study Materials</a>
+                    <a href="career-guide.html">Career Guide</a>
+                    <a href="alumni-network.html">Alumni Network</a>
+                    <a href="contribute.html">Contribute Tests</a>
+                </div>
+                
+                <div class="footer-social">
+                    <h4>Connect with Alumni</h4>
+                    <div class="social-icons">
+                        <a href="#"><i class="fab fa-linkedin"></i></a>
+                        <a href="#"><i class="fab fa-github"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                    </div>
+                    <p class="contact-email">alumni.tests@rungtauniversity.edu</p>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2023 Rungta University - Alumni Tests Portal</p>
+                <p><span id="totalTests">500+</span> practice tests available</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Floating Action Button -->
+    <div class="fab-button" id="fabButton">
+        <i class="fas fa-graduation-cap"></i

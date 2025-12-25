@@ -1,0 +1,837 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Live Discussion - CampusVent | Rungta University</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="additional-styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Roboto:wght@300;400;500&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Animated Background -->
+    <div class="animated-bg">
+        <div class="gradient-orb"></div>
+        <div class="gradient-orb"></div>
+        <div class="gradient-orb"></div>
+    </div>
+    
+    <!-- Particles -->
+    <div class="particles">
+        <div class="particle"></div>
+        <div class="particle"></div>
+        <div class="particle"></div>
+        <div class="particle"></div>
+        <div class="particle"></div>
+    </div>
+    
+    <!-- Header/Navigation -->
+    <header>
+        <nav class="navbar">
+            <div class="logo-container">
+                <h1 class="university-name">Rungta <span>University</span></h1>
+                <h2 class="portal-title">Live Discussion</h2>
+            </div>
+            <div class="nav-links">
+                <a href="index.html" class="nav-link"><i class="fas fa-home"></i> Home</a>
+                <a href="dashboard.html" class="nav-link"><i class="fas fa-tachometer-alt"></i> Dashboard</a>
+                <a href="feedback.html" class="nav-link"><i class="fas fa-comment-alt"></i> Feedback</a>
+                <a href="discussion.html" class="nav-link active"><i class="fas fa-comments"></i> Live Discussion</a>
+                <a href="alumni.html" class="nav-link"><i class="fas fa-user-graduate"></i> Alumni Tests</a>
+                <div class="user-menu">
+                    <img src="https://ui-avatars.com/api/?name=Md+Shahzeb&background=1e3a8a&color=fff" alt="User" class="user-avatar">
+                    <span class="user-name">Md Shahzeb</span>
+                    <div class="user-dropdown">
+                        <a href="profile.html"><i class="fas fa-user"></i> Profile</a>
+                        <a href="my-discussions.html"><i class="fas fa-comments"></i> My Discussions</a>
+                        <a href="settings.html"><i class="fas fa-cog"></i> Settings</a>
+                        <a href="index.html"><i class="fas fa-sign-out-alt"></i> Logout</a>
+                    </div>
+                </div>
+            </div>
+            <div class="mobile-menu-btn">
+                <i class="fas fa-bars"></i>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Live Discussion Main Content -->
+    <main class="discussion-container">
+        <div class="container">
+            <div class="discussion-header">
+                <h1><i class="fas fa-comments"></i> Live Campus Discussions</h1>
+                <p>Join real-time conversations about campus life, share ideas, and connect with fellow students</p>
+                <div class="discussion-stats">
+                    <span><i class="fas fa-users"></i> <strong id="totalOnline">458</strong> Online Now</span>
+                    <span><i class="fas fa-comment"></i> <strong>1,245</strong> Active Discussions</span>
+                    <span><i class="fas fa-fire"></i> <strong>12</strong> Trending Topics</span>
+                </div>
+            </div>
+            
+            <div class="discussion-content">
+                <!-- Left Sidebar - Discussion Rooms -->
+                <div class="discussion-sidebar">
+                    <div class="sidebar-section">
+                        <h3><i class="fas fa-list"></i> All Discussion Rooms</h3>
+                        <div class="room-filters">
+                            <button class="filter-btn active" data-filter="all">All Rooms</button>
+                            <button class="filter-btn" data-filter="trending">Trending</button>
+                            <button class="filter-btn" data-filter="recent">Recent</button>
+                        </div>
+                    </div>
+                    
+                    <div class="rooms-list">
+                        <div class="room-item trending" data-room="facilities">
+                            <div class="room-icon">
+                                <i class="fas fa-building"></i>
+                            </div>
+                            <div class="room-info">
+                                <h4>Campus Facilities & Infrastructure</h4>
+                                <div class="room-meta">
+                                    <span><i class="fas fa-users"></i> 148 online</span>
+                                    <span><i class="fas fa-comment"></i> 245 messages</span>
+                                </div>
+                            </div>
+                            <div class="room-status">
+                                <span class="status-indicator active"></span>
+                            </div>
+                        </div>
+                        
+                        <div class="room-item active" data-room="academic">
+                            <div class="room-icon">
+                                <i class="fas fa-graduation-cap"></i>
+                            </div>
+                            <div class="room-info">
+                                <h4>Academic & Study Discussions</h4>
+                                <div class="room-meta">
+                                    <span><i class="fas fa-users"></i> 89 online</span>
+                                    <span><i class="fas fa-comment"></i> 189 messages</span>
+                                </div>
+                            </div>
+                            <div class="room-status">
+                                <span class="status-indicator active"></span>
+                            </div>
+                        </div>
+                        
+                        <div class="room-item" data-room="food">
+                            <div class="room-icon">
+                                <i class="fas fa-utensils"></i>
+                            </div>
+                            <div class="room-info">
+                                <h4>Cafeteria & Food Services</h4>
+                                <div class="room-meta">
+                                    <span><i class="fas fa-users"></i> 76 online</span>
+                                    <span><i class="fas fa-comment"></i> 156 messages</span>
+                                </div>
+                            </div>
+                            <div class="room-status">
+                                <span class="status-indicator active"></span>
+                            </div>
+                        </div>
+                        
+                        <div class="room-item" data-room="hostel">
+                            <div class="room-icon">
+                                <i class="fas fa-home"></i>
+                            </div>
+                            <div class="room-info">
+                                <h4>Hostel Life & Accommodation</h4>
+                                <div class="room-meta">
+                                    <span><i class="fas fa-users"></i> 92 online</span>
+                                    <span><i class="fas fa-comment"></i> 201 messages</span>
+                                </div>
+                            </div>
+                            <div class="room-status">
+                                <span class="status-indicator active"></span>
+                            </div>
+                        </div>
+                        
+                        <div class="room-item" data-room="sports">
+                            <div class="room-icon">
+                                <i class="fas fa-dumbbell"></i>
+                            </div>
+                            <div class="room-info">
+                                <h4>Sports & Recreation</h4>
+                                <div class="room-meta">
+                                    <span><i class="fas fa-users"></i> 54 online</span>
+                                    <span><i class="fas fa-comment"></i> 98 messages</span>
+                                </div>
+                            </div>
+                            <div class="room-status">
+                                <span class="status-indicator active"></span>
+                            </div>
+                        </div>
+                        
+                        <div class="room-item" data-room="tech">
+                            <div class="room-icon">
+                                <i class="fas fa-wifi"></i>
+                            </div>
+                            <div class="room-info">
+                                <h4>Campus Technology & WiFi</h4>
+                                <div class="room-meta">
+                                    <span><i class="fas fa-users"></i> 67 online</span>
+                                    <span><i class="fas fa-comment"></i> 134 messages</span>
+                                </div>
+                            </div>
+                            <div class="room-status">
+                                <span class="status-indicator active"></span>
+                            </div>
+                        </div>
+                        
+                        <div class="room-item" data-room="events">
+                            <div class="room-icon">
+                                <i class="fas fa-calendar-alt"></i>
+                            </div>
+                            <div class="room-info">
+                                <h4>Campus Events & Activities</h4>
+                                <div class="room-meta">
+                                    <span><i class="fas fa-users"></i> 42 online</span>
+                                    <span><i class="fas fa-comment"></i> 87 messages</span>
+                                </div>
+                            </div>
+                            <div class="room-status">
+                                <span class="status-indicator active"></span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <button class="btn-primary btn-block" id="createRoomBtn">
+                        <i class="fas fa-plus-circle"></i> Create New Room
+                    </button>
+                </div>
+                
+                <!-- Main Chat Area -->
+                <div class="chat-main">
+                    <!-- Chat Header -->
+                    <div class="chat-header">
+                        <div class="current-room-info">
+                            <div class="room-icon-lg">
+                                <i class="fas fa-building"></i>
+                            </div>
+                            <div>
+                                <h2 id="currentRoomTitle">Campus Facilities & Infrastructure</h2>
+                                <p id="currentRoomDesc">Discuss everything about campus buildings, classrooms, labs, and other facilities</p>
+                            </div>
+                        </div>
+                        <div class="chat-actions">
+                            <button class="action-btn" title="Mute Room">
+                                <i class="fas fa-volume-mute"></i>
+                            </button>
+                            <button class="action-btn" title="Room Info">
+                                <i class="fas fa-info-circle"></i>
+                            </button>
+                            <button class="action-btn" title="Invite People">
+                                <i class="fas fa-user-plus"></i>
+                            </button>
+                        </div>
+                    </div>
+                    
+                    <!-- Chat Messages -->
+                    <div class="chat-messages" id="chatMessages">
+                        <!-- Welcome Message -->
+                        <div class="message-system">
+                            <div class="message-content">
+                                <h4><i class="fas fa-door-open"></i> Welcome to Campus Facilities Discussion!</h4>
+                                <p>This room is for discussing all campus facilities including buildings, classrooms, labs, libraries, and other infrastructure.</p>
+                                <p><strong>148 students</strong> are currently online in this room.</p>
+                            </div>
+                        </div>
+                        
+                        <!-- Sample Messages -->
+                        <div class="message">
+                            <div class="message-avatar">
+                                <img src="https://ui-avatars.com/api/?name=Anonymous+1&background=8B0000&color=fff" alt="User">
+                            </div>
+                            <div class="message-body">
+                                <div class="message-header">
+                                    <span class="message-sender">Anonymous User 1</span>
+                                    <span class="message-time">10:30 AM</span>
+                                </div>
+                                <div class="message-content">
+                                    Has anyone noticed the AC issues in the new Computer Science building? Some labs are freezing cold!
+                                </div>
+                                <div class="message-actions">
+                                    <button class="message-action"><i class="far fa-thumbs-up"></i> 12</button>
+                                    <button class="message-action"><i class="fas fa-reply"></i> Reply</button>
+                                    <button class="message-action"><i class="far fa-flag"></i></button>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="message">
+                            <div class="message-avatar">
+                                <img src="https://ui-avatars.com/api/?name=Anonymous+2&background=1e3a8a&color=fff" alt="User">
+                            </div>
+                            <div class="message-body">
+                                <div class="message-header">
+                                    <span class="message-sender">Anonymous User 2</span>
+                                    <span class="message-time">10:32 AM</span>
+                                </div>
+                                <div class="message-content">
+                                    Yes! Lab 302 is especially bad. I had to wear a jacket yesterday. Maybe we should submit feedback about this?
+                                </div>
+                                <div class="message-actions">
+                                    <button class="message-action"><i class="far fa-thumbs-up"></i> 8</button>
+                                    <button class="message-action"><i class="fas fa-reply"></i> Reply</button>
+                                    <button class="message-action"><i class="far fa-flag"></i></button>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="message message-own">
+                            <div class="message-body">
+                                <div class="message-header">
+                                    <span class="message-sender">You</span>
+                                    <span class="message-time">10:35 AM</span>
+                                </div>
+                                <div class="message-content">
+                                    I submitted feedback about this last week. The status shows "Under Review" now. Let's hope they fix it soon!
+                                </div>
+                                <div class="message-actions">
+                                    <button class="message-action"><i class="far fa-thumbs-up"></i> 5</button>
+                                    <button class="message-action"><i class="fas fa-reply"></i> Reply</button>
+                                </div>
+                            </div>
+                            <div class="message-avatar">
+                                <img src="https://ui-avatars.com/api/?name=Alex+Smith&background=10b981&color=fff" alt="You">
+                            </div>
+                        </div>
+                        
+                        <div class="message">
+                            <div class="message-avatar">
+                                <img src="https://ui-avatars.com/api/?name=Anonymous+3&background=f59e0b&color=fff" alt="User">
+                            </div>
+                            <div class="message-body">
+                                <div class="message-header">
+                                    <span class="message-sender">Anonymous User 3</span>
+                                    <span class="message-time">10:40 AM</span>
+                                </div>
+                                <div class="message-content">
+                                    While we're discussing facilities, what about the broken chairs in Lecture Hall B? I almost fell during the last class!
+                                </div>
+                                <div class="message-actions">
+                                    <button class="message-action"><i class="far fa-thumbs-up"></i> 15</button>
+                                    <button class="message-action"><i class="fas fa-reply"></i> Reply</button>
+                                    <button class="message-action"><i class="far fa-flag"></i></button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Chat Input -->
+                    <div class="chat-input">
+                        <div class="input-tools">
+                            <button class="tool-btn" title="Add Emoji">
+                                <i class="far fa-smile"></i>
+                            </button>
+                            <button class="tool-btn" title="Attach File">
+                                <i class="fas fa-paperclip"></i>
+                            </button>
+                            <button class="tool-btn" title="Format Text">
+                                <i class="fas fa-bold"></i>
+                            </button>
+                        </div>
+                        <textarea 
+                            id="messageInput" 
+                            placeholder="Type your message here... (Press Enter to send, Shift+Enter for new line)"
+                            rows="2"
+                        ></textarea>
+                        <button id="sendMessageBtn" class="send-btn" disabled>
+                            <i class="fas fa-paper-plane"></i>
+                        </button>
+                    </div>
+                    
+                    <!-- Chat Rules -->
+                    <div class="chat-rules">
+                        <p><i class="fas fa-shield-alt"></i> Please be respectful and follow community guidelines. All messages are moderated.</p>
+                    </div>
+                </div>
+                
+                <!-- Right Sidebar - Online Users -->
+                <div class="online-sidebar">
+                    <div class="sidebar-section">
+                        <h3><i class="fas fa-users"></i> Online Now (<span id="onlineCount">148</span>)</h3>
+                        <div class="users-search">
+                            <input type="text" placeholder="Search users..." id="userSearch">
+                        </div>
+                    </div>
+                    
+                    <div class="users-list">
+                        <div class="user-item">
+                            <div class="user-avatar-sm">
+                                <img src="https://ui-avatars.com/api/?name=Anonymous+1&background=8B0000&color=fff" alt="User">
+                                <span class="user-status online"></span>
+                            </div>
+                            <span class="user-name">Anonymous User 1</span>
+                        </div>
+                        
+                        <div class="user-item">
+                            <div class="user-avatar-sm">
+                                <img src="https://ui-avatars.com/api/?name=Anonymous+2&background=1e3a8a&color=fff" alt="User">
+                                <span class="user-status online"></span>
+                            </div>
+                            <span class="user-name">Anonymous User 2</span>
+                        </div>
+                        
+                        <div class="user-item">
+                            <div class="user-avatar-sm">
+                                <img src="https://ui-avatars.com/api/?name=Anonymous+3&background=f59e0b&color=fff" alt="User">
+                                <span class="user-status online"></span>
+                            </div>
+                            <span class="user-name">Anonymous User 3</span>
+                        </div>
+                        
+                        <div class="user-item">
+                            <div class="user-avatar-sm">
+                                <img src="https://ui-avatars.com/api/?name=Anonymous+4&background=10b981&color=fff" alt="User">
+                                <span class="user-status away"></span>
+                            </div>
+                            <span class="user-name">Anonymous User 4</span>
+                        </div>
+                        
+                        <div class="user-item">
+                            <div class="user-avatar-sm">
+                                <img src="https://ui-avatars.com/api/?name=Anonymous+5&background=8B0000&color=fff" alt="User">
+                                <span class="user-status online"></span>
+                            </div>
+                            <span class="user-name">Anonymous User 5</span>
+                        </div>
+                        
+                        <div class="user-item">
+                            <div class="user-avatar-sm">
+                                <img src="https://ui-avatars.com/api/?name=Anonymous+6&background=1e3a8a&color=fff" alt="User">
+                                <span class="user-status online"></span>
+                            </div>
+                            <span class="user-name">Anonymous User 6</span>
+                        </div>
+                        
+                        <div class="user-item">
+                            <div class="user-avatar-sm">
+                                <img src="https://ui-avatars.com/api/?name=Anonymous+7&background=f59e0b&color=fff" alt="User">
+                                <span class="user-status dnd"></span>
+                            </div>
+                            <span class="user-name">Anonymous User 7</span>
+                        </div>
+                    </div>
+                    
+                    <div class="user-note">
+                        <p><i class="fas fa-info-circle"></i> All users appear as "Anonymous" to protect privacy.</p>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Trending Topics -->
+            <div class="trending-section">
+                <h2><i class="fas fa-fire"></i> Trending Discussion Topics</h2>
+                <div class="topics-grid">
+                    <div class="topic-card">
+                        <div class="topic-header">
+                            <span class="topic-tag">#CampusFacilities</span>
+                            <span class="topic-stats"><i class="fas fa-comment"></i> 245</span>
+                        </div>
+                        <h3>AC Issues in New Buildings</h3>
+                        <p>Students discussing temperature problems in newly constructed campus buildings</p>
+                        <a href="#" class="topic-link">Join Discussion →</a>
+                    </div>
+                    
+                    <div class="topic-card">
+                        <div class="topic-header">
+                            <span class="topic-tag">#Library</span>
+                            <span class="topic-stats"><i class="fas fa-comment"></i> 189</span>
+                        </div>
+                        <h3>Extended Library Hours</h3>
+                        <p>Debate about extending library timings during exam season</p>
+                        <a href="#" class="topic-link">Join Discussion →</a>
+                    </div>
+                    
+                    <div class="topic-card">
+                        <div class="topic-header">
+                            <span class="topic-tag">#WiFi</span>
+                            <span class="topic-stats"><i class="fas fa-comment"></i> 167</span>
+                        </div>
+                        <h3>Campus WiFi Improvements</h3>
+                        <p>Discussion about improving internet connectivity in hostels</p>
+                        <a href="#" class="topic-link">Join Discussion →</a>
+                    </div>
+                    
+                    <div class="topic-card">
+                        <div class="topic-header">
+                            <span class="topic-tag">#Cafeteria</span>
+                            <span class="topic-stats"><i class="fas fa-comment"></i> 142</span>
+                        </div>
+                        <h3>More Vegan Options Needed</h3>
+                        <p>Students requesting more dietary options in campus food courts</p>
+                        <a href="#" class="topic-link">Join Discussion →</a>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Quick Actions -->
+            <div class="quick-actions-section">
+                <div class="action-card">
+                    <i class="fas fa-bullhorn"></i>
+                    <h3>Start a Discussion</h3>
+                    <p>Create a new discussion room on any topic you care about</p>
+                    <button class="btn-outline" id="startDiscussionBtn">Start Now</button>
+                </div>
+                
+                <div class="action-card">
+                    <i class="fas fa-poll"></i>
+                    <h3>Create a Poll</h3>
+                    <p>Get opinions from the community with interactive polls</p>
+                    <button class="btn-outline" id="createPollBtn">Create Poll</button>
+                </div>
+                
+                <div class="action-card">
+                    <i class="fas fa-users"></i>
+                    <h3>Join Study Groups</h3>
+                    <p>Connect with students studying similar subjects</p>
+                    <button class="btn-outline" id="joinGroupsBtn">Find Groups</button>
+                </div>
+                
+                <div class="action-card">
+                    <i class="fas fa-flag"></i>
+                    <h3>Report Issues</h3>
+                    <p>Report inappropriate content or behavior in discussions</p>
+                    <button class="btn-outline" id="reportBtn">Report</button>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Create Room Modal -->
+    <div class="modal" id="createRoomModal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h2><i class="fas fa-plus-circle"></i> Create New Discussion Room</h2>
+                <button class="modal-close">&times;</button>
+            </div>
+            <div class="modal-body">
+                <form id="roomForm">
+                    <div class="form-group">
+                        <label for="roomName"><i class="fas fa-heading"></i> Room Name</label>
+                        <input type="text" id="roomName" placeholder="e.g., Student Council Updates" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="roomDescription"><i class="fas fa-align-left"></i> Description</label>
+                        <textarea id="roomDescription" rows="3" placeholder="What will this room be about? What topics will be discussed?" required></textarea>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="roomCategory"><i class="fas fa-tag"></i> Category</label>
+                        <select id="roomCategory" required>
+                            <option value="">Select a category</option>
+                            <option value="academic">Academic & Studies</option>
+                            <option value="facilities">Campus Facilities</option>
+                            <option value="food">Food & Dining</option>
+                            <option value="hostel">Hostel & Accommodation</option>
+                            <option value="sports">Sports & Recreation</option>
+                            <option value="events">Campus Events</option>
+                            <option value="clubs">Clubs & Societies</option>
+                            <option value="career">Career & Internships</option>
+                            <option value="general">General Discussion</option>
+                        </select>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label><i class="fas fa-lock"></i> Room Privacy</label>
+                        <div class="privacy-options">
+                            <label class="privacy-option">
+                                <input type="radio" name="privacy" value="public" checked>
+                                <div class="privacy-content">
+                                    <i class="fas fa-globe"></i>
+                                    <div>
+                                        <strong>Public Room</strong>
+                                        <small>Anyone can join and participate</small>
+                                    </div>
+                                </div>
+                            </label>
+                            <label class="privacy-option">
+                                <input type="radio" name="privacy" value="private">
+                                <div class="privacy-content">
+                                    <i class="fas fa-lock"></i>
+                                    <div>
+                                        <strong>Private Room</strong>
+                                        <small>Invite only with approval</small>
+                                    </div>
+                                </div>
+                            </label>
+                        </div>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label><i class="fas fa-cog"></i> Room Settings</label>
+                        <div class="room-settings">
+                            <label class="setting-option">
+                                <input type="checkbox" name="moderation" checked>
+                                <span>Enable message moderation</span>
+                            </label>
+                            <label class="setting-option">
+                                <input type="checkbox" name="anonymous" checked>
+                                <span>Allow anonymous posting</span>
+                            </label>
+                            <label class="setting-option">
+                                <input type="checkbox" name="history">
+                                <span>Save chat history</span>
+                            </label>
+                        </div>
+                    </div>
+                </form>
+            </div>
+            <div class="modal-footer">
+                <button class="btn-secondary" id="cancelRoomBtn">Cancel</button>
+                <button class="btn-primary" id="createRoomBtnConfirm">Create Room</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <h2 class="university-name">Rungta <span>University</span></h2>
+                    <h3>Live Discussions</h3>
+                    <p>Connect • Share • Discuss</p>
+                    <div class="footer-stats">
+                        <span><i class="fas fa-users"></i> <strong id="footerOnline">458</strong> Online</span>
+                        <span><i class="fas fa-comments"></i> <strong>1,245</strong> Discussions</span>
+                    </div>
+                </div>
+                
+                <div class="footer-links">
+                    <h4>Popular Rooms</h4>
+                    <a href="#" data-room="facilities"><i class="fas fa-building"></i> Campus Facilities</a>
+                    <a href="#" data-room="academic"><i class="fas fa-graduation-cap"></i> Academic Help</a>
+                    <a href="#" data-room="food"><i class="fas fa-utensils"></i> Food & Dining</a>
+                    <a href="#" data-room="hostel"><i class="fas fa-home"></i> Hostel Life</a>
+                </div>
+                
+                <div class="footer-links">
+                    <h4>Quick Links</h4>
+                    <a href="index.html"><i class="fas fa-home"></i> Home</a>
+                    <a href="dashboard.html"><i class="fas fa-tachometer-alt"></i> Dashboard</a>
+                    <a href="feedback.html"><i class="fas fa-comment-alt"></i> Submit Feedback</a>
+                    <a href="alumni.html"><i class="fas fa-user-graduate"></i> Alumni Tests</a>
+                </div>
+                
+                <div class="footer-links">
+                    <h4>Resources</h4>
+                    <a href="community-guidelines.html"><i class="fas fa-shield-alt"></i> Community Guidelines</a>
+                    <a href="moderation-policy.html"><i class="fas fa-gavel"></i> Moderation Policy</a>
+                    <a href="report-issues.html"><i class="fas fa-flag"></i> Report Issues</a>
+                    <a href="help-center.html"><i class="fas fa-question-circle"></i> Help Center</a>
+                </div>
+                
+                <div class="footer-social">
+                    <h4>Connect With Us</h4>
+                    <div class="social-icons">
+                        <a href="#"><i class="fab fa-discord"></i></a>
+                        <a href="#"><i class="fab fa-telegram"></i></a>
+                        <a href="#"><i class="fab fa-whatsapp"></i></a>
+                        <a href="#"><i class="fab fa-slack"></i></a>
+                    </div>
+                    <p class="contact-email">discussions@rungtauniversity.edu</p>
+                    <p class="contact-phone"><i class="fas fa-phone"></i> +91-XXX-XXXX-XXX</p>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2023 Rungta University - Live Discussion Platform. All rights reserved.</p>
+                <p>Designed with <i class="fas fa-heart" style="color: #ef4444;"></i> for the Rungta University community</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Floating Action Button -->
+    <div class="fab-button" id="fabButton">
+        <i class="fas fa-comment"></i>
+    </div>
+
+    <script src="script.js"></script>
+    <script>
+        // Live Discussion Page Specific JavaScript
+        document.addEventListener('DOMContentLoaded', function() {
+            // Set current page
+            setActiveNavLink();
+            
+            // Setup room selection
+            setupRoomSelection();
+            
+            // Setup chat functionality
+            setupChat();
+            
+            // Setup modals
+            setupDiscussionModals();
+            
+            // Setup FAB
+            setupDiscussionFAB();
+            
+            // Update online users count
+            updateOnlineUsers();
+        });
+        
+        function setupRoomSelection() {
+            const roomItems = document.querySelectorAll('.room-item');
+            const roomTitle = document.getElementById('currentRoomTitle');
+            const roomDesc = document.getElementById('currentRoomDesc');
+            
+            const roomData = {
+                facilities: {
+                    title: 'Campus Facilities & Infrastructure',
+                    desc: 'Discuss everything about campus buildings, classrooms, labs, and other facilities'
+                },
+                academic: {
+                    title: 'Academic & Study Discussions',
+                    desc: 'Share study tips, course advice, and academic resources with fellow students'
+                },
+                food: {
+                    title: 'Cafeteria & Food Services',
+                    desc: 'Talk about food quality, menu suggestions, and dining experiences on campus'
+                },
+                hostel: {
+                    title: 'Hostel Life & Accommodation',
+                    desc: 'Discuss hostel facilities, roommates, and accommodation-related issues'
+                },
+                sports: {
+                    title: 'Sports & Recreation',
+                    desc: 'Talk about sports facilities, teams, events, and recreational activities'
+                },
+                tech: {
+                    title: 'Campus Technology & WiFi',
+                    desc: 'Discuss internet connectivity, tech facilities, and digital resources'
+                },
+                events: {
+                    title: 'Campus Events & Activities',
+                    desc: 'Share information about upcoming events and campus activities'
+                }
+            };
+            
+            roomItems.forEach(item => {
+                item.addEventListener('click', function() {
+                    // Remove active class from all rooms
+                    roomItems.forEach(room => room.classList.remove('active'));
+                    
+                    // Add active class to clicked room
+                    this.classList.add('active');
+                    
+                    // Update chat room info
+                    const roomType = this.dataset.room;
+                    if (roomData[roomType]) {
+                        roomTitle.textContent = roomData[roomType].title;
+                        roomDesc.textContent = roomData[roomType].desc;
+                        
+                        // Show notification
+                        showNotification(`Joined ${roomData[roomType].title}`);
+                        
+                        // Clear chat input
+                        document.getElementById('messageInput').value = '';
+                        
+                        // Enable send button
+                        document.getElementById('sendMessageBtn').disabled = false;
+                    }
+                });
+            });
+        }
+        
+        function setupChat() {
+            const messageInput = document.getElementById('messageInput');
+            const sendBtn = document.getElementById('sendMessageBtn');
+            const chatMessages = document.getElementById('chatMessages');
+            
+            // Enable/disable send button based on input
+            messageInput.addEventListener('input', function() {
+                sendBtn.disabled = this.value.trim() === '';
+            });
+            
+            // Send message on button click
+            sendBtn.addEventListener('click', sendMessage);
+            
+            // Send message on Enter key (but allow Shift+Enter for new line)
+            messageInput.addEventListener('keydown', function(e) {
+                if (e.key === 'Enter' && !e.shiftKey) {
+                    e.preventDefault();
+                    sendMessage();
+                }
+            });
+            
+            function sendMessage() {
+                const message = messageInput.value.trim();
+                if (message) {
+                    // Create new message element
+                    const messageElement = createMessageElement(message);
+                    
+                    // Add to chat
+                    chatMessages.appendChild(messageElement);
+                    
+                    // Clear input
+                    messageInput.value = '';
+                    sendBtn.disabled = true;
+                    
+                    // Scroll to bottom
+                    chatMessages.scrollTop = chatMessages.scrollHeight;
+                    
+                    // Add typing indicator for other users
+                    simulateTyping();
+                }
+            }
+            
+            function createMessageElement(text) {
+                const messageDiv = document.createElement('div');
+                messageDiv.className = 'message message-own';
+                messageDiv.innerHTML = `
+                    <div class="message-body">
+                        <div class="message-header">
+                            <span class="message-sender">You</span>
+                            <span class="message-time">${getCurrentTime()}</span>
+                        </div>
+                        <div class="message-content">${text}</div>
+                        <div class="message-actions">
+                            <button class="message-action"><i class="far fa-thumbs-up"></i> 0</button>
+                            <button class="message-action"><i class="fas fa-reply"></i> Reply</button>
+                        </div>
+                    </div>
+                    <div class="message-avatar">
+                        <img src="https://ui-avatars.com/api/?name=Alex+Smith&background=10b981&color=fff" alt="You">
+                    </div>
+                `;
+                return messageDiv;
+            }
+            
+            function getCurrentTime() {
+                const now = new Date();
+                return now.toLocaleTimeString([], { hour: '2-digit', minute: '2-digit' });
+            }
+            
+            function simulateTyping() {
+                // Simulate other users typing
+                setTimeout(() => {
+                    const typingIndicator = document.createElement('div');
+                    typingIndicator.className = 'typing-indicator';
+                    typingIndicator.innerHTML = `
+                        <div class="typing-dots">
+                            <span></span>
+                            <span></span>
+                            <span></span>
+                        </div>
+                        <span class="typing-text">Anonymous User is typing...</span>
+                    `;
+                    
+                    chatMessages.appendChild(typingIndicator);
+                    chatMessages.scrollTop = chatMessages.scrollHeight;
+                    
+                    // Remove typing indicator after random time
+                    setTimeout(() => {
+                        typingIndicator.remove();
+                    }, 2000 + Math.random() * 3000);
+                }, 1000);
+            }
+        }
+        
+        function setupDiscussionModals() {
+            const createRoomBtn = document.getElementById('createRoomBtn');
+            const createRoomModal = document.getElementById('createRoomModal');
+            const cancelRoomBtn = document.getElementById('cancelRoomBtn');
+            const createRoomBtnConfirm = document.getElementById('createRoomBtnConfirm');
+            const closeButtons = document.querySelectorAll('.modal-
