@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login - CampusVent | Rungta University</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="additional-styles.css">
+    <link rel="stylesheet" href="login.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Roboto:wght@300;400;500&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Animated Background -->
+    <div class="animated-bg">
+        <div class="gradient-orb"></div>
+        <div class="gradient-orb"></div>
+        <div class="gradient-orb"></div>
+    </div>
+    
+    <!-- Particles -->
+    <div class="particles">
+        <div class="particle"></div>
+        <div class="particle"></div>
+        <div class="particle"></div>
+        <div class="particle"></div>
+        <div class="particle"></div>
+    </div>
+    
+    <!-- Login Container -->
+    <div class="login-container">
+        <!-- Login Card -->
+        <div class="login-card">
+            <!-- Header with Logo -->
+            <div class="login-header">
+                <div class="login-logo">
+                    <h1 class="university-name">Rungta <span>University</span></h1>
+                    <h2 class="portal-title">CampusVent</h2>
+                    <p>Anonymous Feedback Portal</p>
+                </div>
+            </div>
+            
+            <!-- Login Form -->
+            <div class="login-form">
+                <h3>Welcome Back</h3>
+                <p class="login-subtitle">Sign in to your CampusVent account</p>
+                
+                <form id="loginForm">
+                    <!-- University ID -->
+                    <div class="form-group">
+                        <label for="universityId">
+                            <i class="fas fa-id-card"></i> University ID
+                        </label>
+                        <input 
+                            type="text" 
+                            id="universityId" 
+                            placeholder="Enter your RU ID (e.g., RU2023CS001)" 
+                            required
+                            autocomplete="username"
+                        >
+                        <small class="form-hint">Format: RU[Year][Department][Number]</small>
+                    </div>
+                    
+                    <!-- Password -->
+                    <div class="form-group">
+                        <label for="password">
+                            <i class="fas fa-lock"></i> Password
+                        </label>
+                        <div class="password-input">
+                            <input 
+                                type="password" 
+                                id="password" 
+                                placeholder="Enter your password" 
+                                required
+                                autocomplete="current-password"
+                            >
+                            <button type="button" class="password-toggle" id="passwordToggle">
+                                <i class="fas fa-eye"></i>
+                            </button>
+                        </div>
+                        <small class="form-hint">Minimum 8 characters with letters and numbers</small>
+                    </div>
+                    
+                    <!-- User Type Selection -->
+                    <div class="form-group">
+                        <label><i class="fas fa-user-tag"></i> I am a:</label>
+                        <div class="user-type-selection">
+                            <label class="user-type-option">
+                                <input type="radio" name="userType" value="student" checked>
+                                <div class="user-type-content">
+                                    <i class="fas fa-user-graduate"></i>
+                                    <span>Student</span>
+                                </div>
+                            </label>
+                            <label class="user-type-option">
+                                <input type="radio" name="userType" value="faculty">
+                                <div class="user-type-content">
+                                    <i class="fas fa-chalkboard-teacher"></i>
+                                    <span>Faculty</span>
+                                </div>
+                            </label>
+                            <label class="user-type-option">
+                                <input type="radio" name="userType" value="staff">
+                                <div class="user-type-content">
+                                    <i class="fas fa-user-tie"></i>
+                                    <span>Staff</span>
+                                </div>
+                            </label>
+                            <label class="user-type-option">
+                                <input type="radio" name="userType" value="alumni">
+                                <div class="user-type-content">
+                                    <i class="fas fa-user-graduate"></i>
+                                    <span>Alumni</span>
+                                </div>
+                            </label>
+                        </div>
+                    </div>
+                    
+                    <!-- Remember Me & Forgot Password -->
+                    <div class="form-options">
+                        <label class="checkbox-label">
+                            <input type="checkbox" id="rememberMe">
+                            <span>Remember me</span>
+                        </label>
+                        <a href="forgot-password.html" class="forgot-password">
+                            Forgot Password?
+                        </a>
+                    </div>
+                    
+                    <!-- Submit Button -->
+                    <button type="submit" class="btn-login">
+                        <i class="fas fa-sign-in-alt"></i> Sign In to CampusVent
+                    </button>
+                    
+                    <!-- Demo Login Options -->
+                    <div class="demo-login">
+                        <p class="demo-title">Quick Demo Login (Click to try):</p>
+                        <div class="demo-options">
+                            <button type="button" class="demo-btn student" data-id="RU2023CS001" data-type="student">
+                                <i class="fas fa-user-graduate"></i> Student Demo
+                            </button>
+                            <button type="button" class="demo-btn faculty" data-id="RU2021CS001" data-type="faculty">
+                                <i class="fas fa-chalkboard-teacher"></i> Faculty Demo
+                            </button>
+                            <button type="button" class="demo-btn staff" data-id="RUADMIN001" data-type="staff">
+                                <i class="fas fa-user-tie"></i> Staff Demo
+                            </button>
+                        </div>
+                    </div>
+                </form>
+                
+                <!-- Sign Up Link -->
+                <div class="signup-link">
+                    <p>Don't have an account? <a href="register.html">Create Account</a></p>
+                    <p class="signup-note">University ID and password are provided by the administration</p>
+                </div>
+            </div>
+            
+            <!-- Login Footer -->
+            <div class="login-footer">
+                <div class="security-info">
+                    <i class="fas fa-shield-alt"></i>
+                    <span>Secure login with SSL encryption</span>
+                </div>
+                <div class="quick-links">
+                    <a href="index.html"><i class="fas fa-home"></i> Back to Home</a>
+                    <a href="help.html"><i class="fas fa-question-circle"></i> Help Center</a>
+                    <a href="contact.html"><i class="fas fa-envelope"></i> Contact Support</a>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Login Sidebar (Info) -->
+        <div class="login-sidebar">
+            <div class="sidebar-content">
+                <h2><i class="fas fa-comments"></i> Join the Campus Conversation</h2>
+                
+                <div class="features-list">
+                    <div class="feature-item">
+                        <i class="fas fa-user-secret"></i>
+                        <div>
+                            <h3>Anonymous Feedback</h3>
+                            <p>Share your thoughts without revealing your identity</p>
+                        </div>
+                    </div>
+                    
+                    <div class="feature-item">
+                        <i class="fas fa-bullhorn"></i>
+                        <div>
+                            <h3>Make an Impact</h3>
+                            <p>Your feedback leads to real campus improvements</p>
+                        </div>
+                    </div>
+                    
+                    <div class="feature-item">
+                        <i class="fas fa-chart-line"></i>
+                        <div>
+                            <h3>Track Progress</h3>
+                            <p>See issues marked as "Resolved" in real-time</p>
+                        </div>
+                    </div>
+                    
+                    <div class="feature-item">
+                        <i class="fas fa-users"></i>
+                        <div>
+                            <h3>Community Discussions</h3>
+                            <p>Participate in live discussions with peers</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="testimonials">
+                    <h3><i class="fas fa-star"></i> What Students Say</h3>
+                    <div class="testimonial">
+                        <p>"CampusVent helped get our hostel WiFi fixed within a week!"</p>
+                        <span class="testimonial-author">- Computer Science Student</span>
+                    </div>
+                    <div class="testimonial">
+                        <p>"Finally, a platform where we can voice concerns anonymously."</p>
+                        <span class="testimonial-author">- MBA Student</span>
+                    </div>
+                </div>
+                
+                <div class="stats">
+                    <div class="stat">
+                        <span class="stat-number">3,458</span>
+                        <span class="stat-label">Active Users</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat-number">1,247</span>
+                        <span class="stat-label">Issues Raised</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat-number">892</span>
+                        <span class="stat-label">Issues Resolved</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Login Script -->
+    <script src="script.js"></script>
+    <script src="login.js"></script>
+</body>
+</html>
